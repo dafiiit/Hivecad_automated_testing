@@ -1,0 +1,4 @@
+browser-use==0.1.40
+langchain-core==0.3.28
+langchain-openai==0.2.14
+python-dotenv==1.0.1
